@@ -7,4 +7,4 @@
 - Entry: 900 characters / 900 bytes, ASCII-only
 - Formula: 30% bergamot FCF / 15% lavender / 9% Sichuan pepper / 2% star anise / 40% ambroxan crystals / 4% vanilla oleoresin — 5.00 g concentrate + 20.00 g perfumer's alcohol = 25 g, 20% EDP
 - Tests: program run 10x, byte-identical output, no stdout, exit 0 (see test log below)
-- Commit SHA: TBD (filled after push)
+- Commit SHA: 3b20527e80bbf93b0cb8c43248edc0ff1ff214c5 (filled after push)
